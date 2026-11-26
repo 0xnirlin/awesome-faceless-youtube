@@ -105,6 +105,11 @@ A curated list of rules, data, tools and guides for people who run faceless YouT
 
 ## Shorts
 
+- [Ziztu Clip Maker](https://getziztu.com/clipper) - Turns YouTube, Twitch and Kick streams or long videos (up to 10 hours) into vertical 1080x1920 Shorts and Reels with word-timed captions, hook titles and facecam framing. First video free (15 minutes, no card), then a 7-day free trial with 60 minutes. Also available as an [MCP server for Claude, Codex and Cursor](https://getziztu.com/docs/mcp/clips).
+- [Free Twitch Clip Downloader](https://getziztu.com/tools/twitch-clip-downloader) - Downloads public Twitch clips as 1080p MP4 with no login and no watermark.
+- [Free Kick Clip Downloader](https://getziztu.com/tools/kick-clip-downloader) - Downloads public Kick clips as MP4 with no login and no watermark.
+- [OpusClip alternatives](https://getziztu.com/blog/opus-clip-alternatives) - Comparison of AI clip makers for streams, podcasts and Shorts.
+- [Content Rewards: how clipping campaigns pay](https://getziztu.com/blog/content-rewards-clipping) - How view-based clipping campaigns work and what rules clippers check.
 - [YouTube Shorts maker](https://getziztu.com/youtube-shorts) - Ziztu page for making vertical Shorts.
 - [YouTube Shorts not getting views](https://getziztu.com/blog/youtube-shorts-not-getting-views) - Common reasons a Short stalls and what to check.
 - [Do YouTube Shorts count towards watch hours?](https://getziztu.com/blog/do-youtube-shorts-count-towards-watch-hours) - How Shorts views relate to the Partner Program thresholds.
