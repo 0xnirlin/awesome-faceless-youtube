@@ -79,6 +79,7 @@ A curated list of rules, data, tools and guides for people who run faceless YouT
 
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - Professional video editor with a free version.
 - [CapCut](https://www.capcut.com) - Video editor for desktop and phone.
+- [Clipping AI](https://clippingai.org/) - Cuts narrated recordings into captioned vertical clips using the spoken transcript.
 - [Shotcut](https://shotcut.org) - Free, open source video editor.
 - [Kdenlive](https://kdenlive.org) - Free, open source video editor.
 - [OBS Studio](https://obsproject.com) - Free, open source software for screen recording and streaming.
