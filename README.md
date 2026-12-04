@@ -135,6 +135,7 @@ A curated list of rules, data, tools and guides for people who run faceless YouT
 - [Ziztu skills repository](https://github.com/0xnirlin/ziztu) - Open source skills for working with Ziztu from an AI coding agent.
 - [n8n](https://n8n.io) - Workflow automation tool that can be self hosted.
 - [Faceless video automation with n8n](https://getziztu.com/blog/faceless-video-automation-n8n) - A guide to automating parts of a video pipeline with n8n.
+- [ReelStyles Free](https://github.com/reelstyles/reelstyles-free) - Free, open video style kits for Claude Code / AI agents to make short-form reels in proven looks.
 
 ## Contributing
 
