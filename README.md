@@ -82,6 +82,7 @@ A curated list of rules, data, tools and guides for people who run faceless YouT
 - [Shotcut](https://shotcut.org) - Free, open source video editor.
 - [Kdenlive](https://kdenlive.org) - Free, open source video editor.
 - [OBS Studio](https://obsproject.com) - Free, open source software for screen recording and streaming.
+- [Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Open-source CLI and MCP server for editing narration, footage and captions in an editable timeline and rendering to MP4 locally.
 - [How to edit faceless YouTube videos](https://getziztu.com/blog/how-to-edit-faceless-youtube-videos) - A guide to cutting narration, footage and visuals together.
 
 ## Free tools
